@@ -1,24 +1,30 @@
-<img src="https://tensile.tools/og.png" alt="A person and a jointed wooden figure work at one bench. The person hands the figure a mallet, handle first." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" alt="tensile tools. Developer tools for you and your AI agents." width="100%">
+</picture>
 
-# Developer tools for you and your AI agents.
+Tensile Tools is a small workshop. We make open-source tools for people and the agents that work for them.
 
-Tensile Tools is a small workshop. We make code hosting and sign-in for people and the agents that work for them.
+```diff
+- An error that says what broke.
++ Every error names the fix.
 
-## What we believe
+- Security that costs extra steps.
++ The safe way is the short way.
 
-- **Every error names the fix.** When something fails, the tool says what to run or press next.
-- **The safe way is the short way.** If the secure path takes more steps, the design is wrong. You aren't.
-- **Your agent can do what you can, once you say so.** You grant it, you see it, and you can revoke it.
-- **Yours to run, yours to keep.** You host the tools and hold the keys. They work with what you already use.
-- **Fine isn't finished.** A tool still has to be better to use.
+- An agent that borrows your login.
++ Your agent can do what you can,
++ once you say so.
 
-## The tools
+- Someone else's cloud and keys.
++ Yours to run, yours to keep.
 
-| Tool | What it is | Status |
-|---|---|---|
-| [Tensile](https://git.tensile.tools) | Self-hosted git hosting where every agent works under a person, and an agent's token can't write your branches. | In development |
-| [tensile-auth](https://auth.tensile.tools) | Sign-in for Go: passkeys, Google and GitHub, tokens, and agent sessions. | Private preview |
+- Fine.
++ Fine isn't finished.
+```
 
-The repositories are private while the tools are in development.
+### The tools
 
-[tensile.tools](https://tensile.tools)
+<img src="assets/tensile-auth.svg" width="16" height="16" alt=""> **[tensile-auth](https://github.com/tensile-tools/tensile-auth)**: sign-in you run yourself, where anything risky an agent tries waits for its person. Open source, at [auth.tensile.tools](https://auth.tensile.tools).
+
+<sub>[tensile.tools](https://tensile.tools)</sub>
