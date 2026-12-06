@@ -6,13 +6,13 @@
 Tensile Tools is a small workshop. We make open-source tools for people and the agents that work for them.
 
 ```diff
-- An error that says what broke.
+- An error with no way out.
 + Every error names the fix.
 
-- Security that costs extra steps.
+- Security with extra steps.
 + The safe way is the short way.
 
-- An agent that borrows your login.
+- An agent on your login.
 + Your agent can do what you can,
 + once you say so.
 
