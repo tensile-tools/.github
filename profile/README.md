@@ -13,8 +13,8 @@ Tensile Tools is a small workshop. We make open-source tools for people and the 
 + The safe way is the short way.
 
 - An agent on your login.
-+ Your agent can do what you can,
-+ once you say so.
++ Your agent can do what
++ you can, once you say so.
 
 - Someone else's cloud and keys.
 + Yours to run, yours to keep.
